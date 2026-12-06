@@ -3,6 +3,7 @@ import { FilmPanel } from '../features/membrane';
 import { SurfaceView,ViewControls } from '../features/observer';
 import { ExperimentPanel } from '../features/experiment';
 import { ArchivePanel } from '../features/archive';
+import { ThicknessPanel } from '../features/thickness';
 import { useSculpture } from './useSculpture';
 export function Workspace() {
   const s=useSculpture();
@@ -14,7 +15,7 @@ export function Workspace() {
           {s.comparison&&<SurfaceView surface={s.comparison.surface} frames={s.comparison.frames} view={s.view} selected={s.selected} change={s.changeView} dragFrame={()=>{}}/>}
         </div><ViewControls view={s.view} change={s.changeView}/>
         {s.comparison&&<div className="comparison-note">{s.comparison.title} · 面积差 {(s.surface.area-s.comparison.surface.area).toFixed(3)}<button onClick={()=>s.compare(null)}>结束对比</button></div>}
-      </section><p role="status">{s.notice}</p><ExperimentPanel {...s} kick={s.kick} toggle={()=>s.setRunning(!s.running)}/><ArchivePanel {...s}/></div>
-    </div><footer>离散曲面实验 · 相对长度与面积 · 彩色用于观察几何，不作为膜厚测量</footer>
+      </section><p role="status">{s.notice}</p><ExperimentPanel {...s} kick={s.kick} toggle={()=>s.setRunning(!s.running)}/><ThicknessPanel surface={s.surface} frames={s.frames}/><ArchivePanel {...s}/></div>
+    </div><footer>离散曲面实验 · 相对长度与面积 · 膜厚由多方向照明干涉分析给出，观察视图彩色不作测厚依据</footer>
   </main>;
 }

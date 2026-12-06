@@ -3,3 +3,23 @@
 @media(max-width:850px){main{padding:18px}.studio{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.canvas-column{grid-row:1}.masthead p{display:none}}
 @media(max-width:480px){main{padding:12px}.masthead{margin-bottom:16px}h1{font-size:31px}h1 small{display:block;font-size:12px;margin:6px 0 0}aside{grid-template-columns:1fr}.panel{padding:15px}.view-controls label{margin:0}.compare-views{grid-template-columns:1fr}.viewport header span{display:none}.archive header{flex-wrap:wrap}}
 .canvas-column,aside{min-width:0}.work-list{max-width:100%}
+/* 干涉测厚 */
+.thickness h3{font-size:13px;margin:18px 0 8px;color:#243954}
+.thickness-layout{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);gap:22px;align-items:start}
+.thickness canvas.map{width:100%;height:auto;border-radius:8px;background:#101b30;display:block;border:1px solid #2a3c5b}
+.legend{margin-top:10px}
+.legend-scale{height:14px;border-radius:4px;border:1px solid var(--line)}
+.legend-ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:monospace;margin-top:3px}
+.legend-items{display:flex;gap:18px;align-items:center;font-size:12px;color:var(--muted);margin-top:8px;flex-wrap:wrap}
+.legend-items i{display:inline-block;width:14px;height:14px;border:1px solid var(--line);border-radius:3px;vertical-align:-2px;margin-right:6px}
+.swatch-multi{background:linear-gradient(45deg,transparent 40%,#ff4fd8 40%,#ff4fd8 60%,transparent 60%)}
+.swatch-break{background:linear-gradient(0deg,transparent 42%,#ff6a5a 42%,#ff6a5a 58%,transparent 58%)}
+.hyp{display:flex;gap:8px;align-items:baseline;font-size:12.5px;color:#243954;margin:8px 0}
+.hyp input{margin-top:2px;flex:none}
+.badge{font-style:normal;font-size:11px;background:#e2f3e4;color:#226b32;border-radius:4px;padding:1px 6px;margin-left:8px;white-space:nowrap}
+.badge.tie{background:#fdf0dc;color:#8a5a17}
+.region-table{width:100%;border-collapse:collapse;font-size:12px}
+.region-table th{text-align:left;color:var(--muted);font-weight:500;padding:4px 8px 4px 0;border-bottom:1px solid var(--line)}
+.region-table td{padding:6px 8px 6px 0;border-bottom:1px solid #e6ebf4;vertical-align:top}
+.flag{color:#c2278f;font-weight:600;white-space:nowrap}
+@media(max-width:1150px){.thickness-layout{grid-template-columns:1fr}}
